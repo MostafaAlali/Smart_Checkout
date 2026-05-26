@@ -1,0 +1,13 @@
+{
+  "session_id": "2025-08-28_12-22-05",
+  "user": "mostafa_alali",
+  "time": "2025-08-28_12-22-05",
+  "face_confidence": 70.6656,
+  "items": [
+    {
+      "name": "snoka",
+      "count": 3,
+      "max_confidence": 0.8825
+    }
+  ]
+}

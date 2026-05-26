@@ -1,0 +1,23 @@
+{
+  "session_id": "2025-08-28_12-22-41",
+  "user": "mostafa_alali",
+  "time": "2025-08-28_12-22-41",
+  "face_confidence": 80.7656,
+  "items": [
+    {
+      "name": "snoka",
+      "count": 2,
+      "max_confidence": 0.9218
+    },
+    {
+      "name": "Alabtal",
+      "count": 1,
+      "max_confidence": 0.8947
+    },
+    {
+      "name": "Sybal",
+      "count": 1,
+      "max_confidence": 0.868
+    }
+  ]
+}

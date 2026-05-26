@@ -1,0 +1,13 @@
+{
+  "session_id": "2025-08-22_21-28-23",
+  "user": "Unknown",
+  "time": "2025-08-22_21-28-23",
+  "face_confidence": 25.3854,
+  "items": [
+    {
+      "name": "Aletta",
+      "count": 1,
+      "max_confidence": 0.967
+    }
+  ]
+}

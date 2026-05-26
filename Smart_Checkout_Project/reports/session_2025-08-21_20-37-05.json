@@ -1,0 +1,23 @@
+{
+  "session_id": "2025-08-21_20-37-05",
+  "user": "william_alodeh",
+  "time": "2025-08-21_20-37-05",
+  "face_confidence": 80.722,
+  "items": [
+    {
+      "name": "Super_sandwich",
+      "count": 1,
+      "max_confidence": 0.8439
+    },
+    {
+      "name": "Bono_star",
+      "count": 1,
+      "max_confidence": 0.7642
+    },
+    {
+      "name": "Sybal",
+      "count": 1,
+      "max_confidence": 0.747
+    }
+  ]
+}

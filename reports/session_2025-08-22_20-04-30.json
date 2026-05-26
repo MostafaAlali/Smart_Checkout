@@ -1,0 +1,13 @@
+{
+  "session_id": "2025-08-22_20-04-30",
+  "user": "william_alodeh",
+  "time": "2025-08-22_20-04-30",
+  "face_confidence": 89.8663,
+  "items": [
+    {
+      "name": "Aletta",
+      "count": 2,
+      "max_confidence": 0.8147
+    }
+  ]
+}

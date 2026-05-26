@@ -1,0 +1,13 @@
+{
+  "session_id": "2025-08-28_12-26-57",
+  "user": "william_alodeh",
+  "time": "2025-08-28_12-26-57",
+  "face_confidence": 82.5204,
+  "items": [
+    {
+      "name": "Indomie",
+      "count": 1,
+      "max_confidence": 0.9068
+    }
+  ]
+}
